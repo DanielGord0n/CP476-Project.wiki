@@ -9,19 +9,19 @@ The team met to review Milestone 02 deliverables and divide responsibilities to 
 
 Daniel Gordon:
 
-* Working Front-End
+* Working Front-End 
 
 * GitHub Projects Kanban
 
 Daniel Gonzalez:
 
-* Back-End Setup 
+* Back-End Setup
 
 * README Update
 
 May Phoo Thadar:
 
-* Database Design Package
+* Database Design Package 
 
 * Activity Blog/Wiki
 
